@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locacompost | Location de Composteurs et Accompagnement à Abidjan</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Louez votre composteur à Abidjan pour 7500 FCFA/mois. Locacompost vous accompagne de A à Z : installation, formation et maintenance de bacs à compost à Cocody, Bingerville et Plateau. Réduisez vos déchets dès aujourd'hui !">
+    <meta name="keywords" content="location composteur, Abidjan, réduire déchets Abidjan, éco-citoyenneté, écologie, compost, agriculture urbaine, Côte d'Ivoire, CyclOpeA">
+    
+    <!-- Open Graph (Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Locacompost | Location de Composteurs à Abidjan">
+    <meta property="og:description" content="Service de location de composteurs et d'accompagnement pour particuliers et entreprises à Abidjan.">
+    <meta property="og:url" content="https://locacompost.org">
+    
+    <!-- Google Fonts: Barlow (Titles) & Open Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Accessibilité : Lien d'évitement -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Notification / Livret Banner -->
+    <div class="livret-banner" id="promo-banner">
+        <span>🍃 Cadeau : Découvrez notre livret pour les enfants <strong>"Le compost, un jeu d'enfant"</strong> !</span>
+        <div class="livret-buttons">
+            <a href="livret-compost-enfants.pdf" download class="btn-banner" id="btn-download-child">Télécharger gratuitement</a>
+            <button class="btn-close-banner" id="btn-close-banner" aria-label="Fermer la bannière">&times;</button>
+        </div>
+    </div>
+
+    <!-- En-tête (Header) constant -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#accueil" class="logo-area" aria-label="Locacompost - Retour à l'accueil">
+                <!-- SVG Icon for Eco-conscious identity -->
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" fill="#a7d42e"/>
+                    <path d="M12 3C7.03 3 3 7.03 3 12C3 16.97 7.03 21 12 21C16.97 21 21 16.97 21 12C21 7.03 16.97 3 12 3ZM12 5C14.2 5 16 6.8 16 9C16 11.2 14.2 13 12 13C9.8 13 8 11.2 8 9C8 6.8 9.8 5 12 5ZM12 18.25C9.03 18.25 6.48 16.75 5 14.47C5.03 12.14 9.67 10.85 12 10.85C14.33 10.85 18.97 12.14 19 14.47C17.52 16.75 14.97 18.25 12 18.25Z" fill="#e98017"/>
+                </svg>
+                <span class="logo-text">Loca<span class="logo-highlight">compost</span></span>
+            </a>
+
+            <!-- Navigation sémantique -->
+            <nav class="nav-menu" id="nav-navigation" aria-label="Menu principal">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#actus" class="nav-link">Actus</a></li>
+                    <li><a href="#apropos" class="nav-link">À propos</a></li>
+                    <li><a href="#partenariats" class="nav-link">Partenariats</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- CTA Constant -->
+                <a href="https://wa.me/2250787829623?text=Bonjour,%20je%20veux%20louer%20un%20composteur,%20que%20dois-je%20faire%20?" target="_blank" rel="noopener" class="btn btn-primary btn-header-cta" id="cta-header-rent">Louez votre composteur</a>
+                
+                <!-- Hamburger Menu button for mobile layout -->
+                <button class="hamburger" id="hamburger-menu-btn" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="nav-navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main id="main-content">
+
+        <!-- SECTION 1 : ACCUEIL -->
+        <section id="accueil" class="section-home">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <span class="badge-eco">🌱 Service Pionnier à Abidjan</span>
+                    <h1>Soyez pionnier, <br><span class="text-orange">réduisez vos déchets</span></h1>
+                    <p class="hero-desc">
+                        Simplifiez le compostage chez vous ou dans votre entreprise. Une solution clé en main d'avenir pour Abidjan, Cocody, Bingerville et le Plateau.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="https://wa.me/2250787829623?text=Bonjour,%20je%20veux%20louer%20un%20composteur,%20que%20dois-je%20faire%20?" target="_blank" rel="noopener" class="btn btn-primary" id="cta-hero-rent">Louez votre composteur</a>
+                        <a href="#contact" class="btn btn-secondary" id="cta-hero-quote">Demander un devis</a>
+                    </div>
+                    
+                    <div class="hero-arguments">
+                        <div class="arg-item">
+                            <span class="arg-icon">🗑️</span>
+                            <p><strong>-40% de déchets</strong> ménagers en moins dans votre poubelle.</p>
+                        </div>
+                        <div class="arg-item">
+                            <span class="arg-icon">💨</span>
+                            <p><strong>Zéro nuisance :</strong> Accompagnement garanti sans odeurs ni nuisibles.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Modern eco illustration container representing the mockup content -->
+                    <div class="hero-card">
+                        <div class="hero-card-img" style="background-image: url('homepage_mockup_desktop_1781212911723.png');" aria-label="Visualisation de la solution Locacompost"></div>
+                        <div class="hero-card-badge">Composteur local en bois durable</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comment ça marche -->
+            <div class="how-it-works">
+                <div class="container">
+                    <h2 class="section-title text-center">Comment ça marche ?</h2>
+                    <p class="section-subtitle text-center">Un processus simple et circulaire, de votre cuisine à la terre.</p>
+                    <div class="steps-grid">
+                        <div class="step-card">
+                            <div class="step-num">1</div>
+                            <h3>Réception</h3>
+                            <p>Nous fabriquons localement et installons votre bac à compost à même la terre dans votre jardin.</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-num">2</div>
+                            <h3>Tri simple</h3>
+                            <p>Vous y déposez vos déchets de cuisine biodégradables au quotidien.</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-num">3</div>
+                            <h3>Suivi régulier</h3>
+                            <p>Un guide-composteur passe chaque mois s'assurer de la qualité du processus et aérer le bac.</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-num">4</div>
+                            <h3>Valorisation</h3>
+                            <p>Obtenez un amendement riche pour vos plantes ou jardins urbains.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Calculateur d'impacts -->
+            <div class="impact-calculator-section">
+                <div class="container calculator-container">
+                    <div class="calc-info">
+                        <h2>Calculez votre impact écologique 📊</h2>
+                        <p>Estimez les déchets que vous pouvez détourner des décharges d'Abidjan et votre contribution à la réduction du carbone.</p>
+                        <a href="brochure-locacompost.pdf" download class="btn-download-link" id="btn-download-brochure">📥 Télécharger la brochure complète (PDF)</a>
+                    </div>
+                    <div class="calc-card">
+                        <div class="form-group">
+                            <label for="foyer-size">Taille de votre foyer / commerce :</label>
+                            <select id="foyer-size" class="form-control">
+                                <option value="2">Petite famille (2-3 personnes)</option>
+                                <option value="4" selected>Famille moyenne (4-5 personnes)</option>
+                                <option value="7">Grande famille (6 personnes et plus)</option>
+                                <option value="20">Commerce / Restaurant</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="compost-freq">Fréquence de repas à domicile :</label>
+                            <select id="compost-freq" class="form-control">
+                                <option value="0.7">Occasionnelle (repas du soir uniquement)</option>
+                                <option value="1" selected>Régulière (midi et soir)</option>
+                                <option value="1.4">Intensive (repas complets 7j/7)</option>
+                            </select>
+                        </div>
+                        <div class="calc-results">
+                            <div class="result-box">
+                                <span class="result-value" id="calc-waste">30 kg</span>
+                                <span class="result-label">Biodéchets évités / mois</span>
+                            </div>
+                            <div class="result-box">
+                                <span class="result-value" id="calc-co2">22.5 kg</span>
+                                <span class="result-label">CO2e économisé / mois</span>
+                            </div>
+                        </div>
+                        <p class="calc-note">
+                            *Estimation basée sur 750g de CO2e évités par kg de biodéchets compostés à la source.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : SERVICES -->
+        <section id="services" class="section-services">
+            <div class="container">
+                <h2 class="section-title text-center">Nos Services sur Mesure</h2>
+                <p class="section-subtitle text-center">Une formule transparente pour les particuliers et des offres adaptées pour les professionnels.</p>
+                
+                <div class="pricing-grid">
+                    <!-- Formule Particuliers -->
+                    <div class="price-card popular">
+                        <div class="price-badge">Recommandé</div>
+                        <h3>Location & Accompagnement Particuliers</h3>
+                        <div class="price-amount">7 500 FCFA <span class="price-period">/ mois</span></div>
+                        <p class="price-desc">Un service clé en main sans aucun engagement pour les foyers ayant un accès jardin.</p>
+                        <ul class="price-features">
+                            <li><strong>Fabrication & Livraison :</strong> Bac en bois local robuste installé chez vous.</li>
+                            <li><strong>Maintenance incluse :</strong> Réparations et entretien annuel garantis.</li>
+                            <li><strong>Suivi Guide-Composteur :</strong> Visites mensuelles de contrôle qualité.</li>
+                            <li><strong>Formation :</strong> Sensibilisation de votre foyer/personnel de maison.</li>
+                            <li><strong>Économie circulaire :</strong> Fin de vie du bac entièrement gérée.</li>
+                        </ul>
+                        <div class="price-cta">
+                            <a href="https://wa.me/2250787829623?text=Bonjour,%20je%20souhaite%20louer%20un%20composteur%20pour%20particulier.%20Quelles%20sont%20les%20modalités%20?" target="_blank" rel="noopener" class="btn btn-primary btn-block" id="cta-service-particulier">Louer mon composteur</a>
+                        </div>
+                    </div>
+
+                    <!-- Formule Entreprises -->
+                    <div class="price-card">
+                        <h3>Hôtels, Restaurants & CHR</h3>
+                        <div class="price-amount">Sur Mesure</div>
+                        <p class="price-desc">Idéal pour les gros producteurs de biodéchets à Abidjan désireux d'améliorer leur impact RSE.</p>
+                        <ul class="price-features">
+                            <li><strong>Audit initial :</strong> Dimensionnement selon vos volumes de cuisine.</li>
+                            <li><strong>Formation des équipes :</strong> Apprentissage des gestes de tri en restauration.</li>
+                            <li><strong>Traçabilité complète :</strong> Rapport d'impact mensuel pour votre communication RSE.</li>
+                            <li><strong>Traitement de proximité :</strong> Valorisation directe pour vos espaces verts ou revente locale.</li>
+                        </ul>
+                        <div class="price-cta">
+                            <a href="#contact" class="btn btn-secondary btn-block" id="cta-service-pro">Demander un devis sur mesure</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 : ACTUS (BLOG AVEC CRUD) -->
+        <section id="actus" class="section-actus">
+            <div class="container">
+                <h2 class="section-title text-center">L'Actualité de Locacompost</h2>
+                <p class="section-subtitle text-center">Découvrez nos astuces de tri, événements écologiques et actus du compostage à Abidjan.</p>
+                
+                <!-- Blog Grid (Public View) -->
+                <div class="blog-grid" id="blog-posts-container">
+                    <!-- Posts will be generated by JS -->
+                </div>
+
+                <!-- Admin Section (CRUD interface) -->
+                <div class="admin-blog-box">
+                    <div class="admin-header-row">
+                        <h2>⚙️ Espace Administration du Blog</h2>
+                        <button class="btn btn-primary btn-sm" id="btn-toggle-admin-form">Créer un nouvel article</button>
+                    </div>
+                    
+                    <!-- Form for Create/Update -->
+                    <form id="blog-admin-form" class="blog-form hidden" aria-label="Formulaire d'article de blog">
+                        <input type="hidden" id="post-edit-id">
+                        <div class="form-row">
+                            <div class="form-group flex-1">
+                                <label for="post-title">Titre de l'article :</label>
+                                <input type="text" id="post-title" class="form-control" placeholder="ex: 5 astuces pour réussir son compost en saison des pluies" required>
+                            </div>
+                            <div class="form-group flex-1">
+                                <label for="post-category">Catégorie :</label>
+                                <select id="post-category" class="form-control">
+                                    <option value="Tutoriels">Tutoriels</option>
+                                    <option value="Écologie">Écologie</option>
+                                    <option value="Événements">Événements</option>
+                                    <option value="Zéro Déchet">Zéro Déchet</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="post-image">Lien de l'image de couverture (URL ou vide pour image par défaut) :</label>
+                            <input type="text" id="post-image" class="form-control" placeholder="https://images.unsplash.com/photo-...">
+                        </div>
+                        <div class="form-group">
+                            <label for="post-summary">Résumé court :</label>
+                            <input type="text" id="post-summary" class="form-control" placeholder="Une brève introduction qui s'affiche sur la carte..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="post-content">Contenu complet :</label>
+                            <textarea id="post-content" class="form-control" rows="5" placeholder="Écrivez le corps de votre article de blog ici..." required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary" id="btn-save-post">Enregistrer l'article</button>
+                            <button type="button" class="btn btn-secondary" id="btn-cancel-post">Annuler</button>
+                        </div>
+                    </form>
+
+                    <!-- Table of Articles (CRUD list) -->
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Titre</th>
+                                    <th>Catégorie</th>
+                                    <th>Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-posts-table-body">
+                                <!-- Generated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 : A PROPOS & PARTENARIATS -->
+        <section id="apropos" class="section-about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="badge-eco">Qui sommes-nous ?</span>
+                        <h2>LOCACOMPOST, par <span class="text-orange">CyclOpeA</span></h2>
+                        <p>
+                            **LOCACOMPOST®** est une initiative développée par **CyclOpeA** en Côte d'Ivoire. Notre objectif principal est de renforcer les compétences locales en gestion des biodéchets et de promouvoir le compostage de proximité à l'échelle de la capitale et d'autres communes ivoiriennes.
+                        </p>
+                        <p>
+                            CyclOpeA est un cabinet de conseil de référence spécialisé sur les problématiques d'économie circulaire et de transition écologique dans les pays du Sud.
+                        </p>
+                        <div class="about-download">
+                            <a href="plaquette-cyclopea.pdf" download class="btn btn-secondary" id="btn-download-cyclopea">📄 Télécharger la plaquette CyclOpeA</a>
+                        </div>
+                    </div>
+                    <div class="about-values">
+                        <div class="value-card">
+                            <span class="value-icon">🌍</span>
+                            <h3>Économie circulaire</h3>
+                            <p>Nous privilégions l'usage sur la possession, favorisons la réparation locale et assurons le recyclage complet de nos bacs.</p>
+                        </div>
+                        <div class="value-card">
+                            <span class="value-icon">🤝</span>
+                            <h3>Collaboration Locale</h3>
+                            <p>Nous construisons un écosystème avec des artisans menuisiers, formateurs et guides-composteurs locaux.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Partenaires & Écosystème -->
+                <div id="partenariats" class="partners-sub-section">
+                    <h3 class="section-title text-center">Notre écosystème de confiance</h3>
+                    <p class="section-subtitle text-center">Ceux qui croient en une gestion plus saine des biodéchets à Abidjan.</p>
+                    
+                    <div class="partners-grid">
+                        <div class="partner-card">
+                            <div class="partner-logo">🪵</div>
+                            <h4>Menuiseries de Cocody</h4>
+                            <p>Artisans locaux fabricant nos bacs de compost en bois certifié et durable.</p>
+                        </div>
+                        <div class="partner-card">
+                            <div class="partner-logo">🍃</div>
+                            <h4>Jardins d'Abidjan</h4>
+                            <p>Utilisateurs du compost mature pour l'agriculture urbaine et le maraîchage.</p>
+                        </div>
+                        <div class="partner-card">
+                            <div class="partner-logo">🏫</div>
+                            <h4>Écoles Vertes</h4>
+                            <p>Établissements scolaires partenaires pour des ateliers pédagogiques.</p>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire Partenariat / Formation -->
+                    <div class="partnership-form-container">
+                        <div class="partnership-intro">
+                            <h3>Devenez Partenaire ou Guide-Composteur</h3>
+                            <p>
+                                Nous formons régulièrement des accompagnants au compostage. Si vous êtes une collectivité, une école, un jardinier ou un particulier motivé pour rejoindre notre dynamique locale, contactez-nous via ce formulaire.
+                            </p>
+                        </div>
+                        <form id="partnership-form" class="standard-form" aria-label="Formulaire d'inscription aux formations ou partenariats">
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="part-name">Nom complet :</label>
+                                    <input type="text" id="part-name" class="form-control" required placeholder="Votre nom et prénoms">
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="part-type">Votre profil :</label>
+                                    <select id="part-type" class="form-control">
+                                        <option value="Particulier">Particulier / Futur Guide</option>
+                                        <option value="Collectivité">Collectivité / Mairie</option>
+                                        <option value="Ecole">École ou Association</option>
+                                        <option value="Artisan">Jardinier / Artisan</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="part-email">Adresse e-mail :</label>
+                                    <input type="email" id="part-email" class="form-control" required placeholder="votre-adresse@email.com">
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="part-phone">Téléphone / WhatsApp :</label>
+                                    <input type="tel" id="part-phone" class="form-control" required placeholder="ex: +225 07 87 82 96 23">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="part-msg">Parlez-nous de votre projet de compostage :</label>
+                                <textarea id="part-msg" class="form-control" rows="4" required placeholder="Pourquoi souhaitez-vous nous rejoindre ?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="btn-submit-partner">Soumettre ma candidature</button>
+                            <p id="part-success" class="success-message hidden">✅ Votre demande a bien été envoyée. Notre équipe de guides-composteurs vous recontactera rapidement !</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 : CONTACT & FAQ -->
+        <section id="contact" class="section-contact-faq">
+            <div class="container">
+                <div class="contact-faq-grid">
+                    
+                    <!-- FAQ Accordion -->
+                    <div class="faq-container">
+                        <h2>Foire Aux Questions (FAQ)</h2>
+                        <p class="faq-intro">Tout savoir sur l'installation, les odeurs et notre accompagnement.</p>
+                        
+                        <div class="faq-list">
+                            <div class="faq-item">
+                                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-1">
+                                    <span>Comment souscrire ? Suis-je éligible ?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer" id="faq-ans-1" hidden>
+                                    <p>Vous habitez à Abidjan dans les communes de Cocody, Bingerville ou Plateau, et vous disposez d'un jardin avec un espace disponible à même la terre ? Ce service est fait pour vous ! Si vous habitez en appartement ou dans une autre commune, le service sera prochainement disponible.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-2">
+                                    <span>Est-ce que le compost sent mauvais ?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer" id="faq-ans-2" hidden>
+                                    <p>Non. S'il est bien équilibré entre les matières sèches (feuilles, cartons) et humides (déchets de cuisine), il ne dégage pas d'odeur. Votre guide-composteur vous expliquera comment ajouter systématiquement des déchets secs au-dessus de vos déchets de cuisine.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-3">
+                                    <span>Le composteur va-t-il attirer les rats ?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer" id="faq-ans-3" hidden>
+                                    <p>Non, s'il est bien géré. Il suffit d'éviter de mettre des quantités trop importantes de restes de viande ou de pain, et de toujours recouvrir vos apports de matières sèches. Ce sont les odeurs de fermentation acide qui attirent les nuisibles.</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-4">
+                                    <span>Faut-il beaucoup de place dans le jardin ?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer" id="faq-ans-4" hidden>
+                                    <p>Non, l'espace requis est de seulement 1 m² pour nos composteurs posés à même la terre. (Une offre pour balcons et terrasses bétonnées de 2 m² sera bientôt lancée !)</p>
+                                </div>
+                            </div>
+
+                            <div class="faq-item">
+                                <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-5">
+                                    <span>Qui s'occupe de l'entretien ?</span>
+                                    <span class="faq-icon">+</span>
+                                </button>
+                                <div class="faq-answer" id="faq-ans-5" hidden>
+                                    <p>Nous vous accompagnons de A à Z ! Nos guides-composteurs réalisent des visites mensuelles de suivi pour aérer le compost, mesurer la température et contrôler l'humidité. Un entretien annuel et les réparations éventuelles de votre bac sont inclus dans votre abonnement.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form & Direct WhatsApp Links -->
+                    <div class="contact-container">
+                        <h2>Contactez-nous</h2>
+                        <p class="contact-desc">
+                            Une question ? Une demande spécifique ou besoin d'un devis pour votre structure ? Remplissez ce formulaire ou écrivez-nous directement par WhatsApp.
+                        </p>
+
+                        <div class="direct-channels">
+                            <a href="https://wa.me/2250787829623?text=Bonjour,%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20composteurs%20Locacompost." target="_blank" rel="noopener" class="channel-btn whatsapp-btn" id="contact-whatsapp-direct">
+                                💬 WhatsApp : +225 07 87 82 96 23
+                            </a>
+                            <a href="mailto:contact@locacompost.org" class="channel-btn email-btn" id="contact-email-direct">
+                                ✉️ Email : contact@locacompost.org
+                            </a>
+                        </div>
+
+                        <form id="contact-form" class="standard-form" aria-label="Formulaire de contact général">
+                            <div class="form-row">
+                                <div class="form-group flex-1">
+                                    <label for="contact-name">Nom complet :</label>
+                                    <input type="text" id="contact-name" class="form-control" required placeholder="Votre nom">
+                                </div>
+                                <div class="form-group flex-1">
+                                    <label for="contact-commune">Commune (Abidjan) :</label>
+                                    <select id="contact-commune" class="form-control">
+                                        <option value="Cocody">Cocody</option>
+                                        <option value="Bingerville">Bingerville</option>
+                                        <option value="Plateau">Plateau</option>
+                                        <option value="Autre">Autre commune</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Numéro WhatsApp / Téléphone :</label>
+                                <input type="tel" id="contact-phone" class="form-control" required placeholder="ex: +225 07 ...">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-msg">Message :</label>
+                                <textarea id="contact-msg" class="form-control" rows="4" required placeholder="Votre message ou demande de devis..."></textarea>
+                            </div>
+                            
+                            <!-- Outil simple de consentement (Cookies & Données) conforme RGPD -->
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="rgpd-consent" required>
+                                <label for="rgpd-consent">J'accepte que mes données soient traitées uniquement dans le cadre de ma demande de compostage par Locacompost.</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="btn-submit-contact">Envoyer le message</button>
+                            <p id="contact-success" class="success-message hidden">✅ Merci ! Votre message a bien été envoyé. Notre équipe vous répondra sous 24h.</p>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page (Footer) constant -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo-text">Loca<span class="logo-highlight">compost</span></span>
+                <p class="brand-tagline">Une initiative de CyclOpeA pour un Abidjan plus vert et responsable.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook Locacompost">📘 Facebook</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram Locacompost">📸 Instagram</a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Plan du site</h3>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Nos Services</a></li>
+                    <li><a href="#actus">Actualités</a></li>
+                    <li><a href="#apropos">À propos & Partenaires</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contact Abidjan</h3>
+                <p>📍 Cocody, Abidjan, Côte d'Ivoire</p>
+                <p>📞 +225 07 87 82 96 23 (WhatsApp)</p>
+                <p>✉️ <a href="mailto:contact@locacompost.org">contact@locacompost.org</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Locacompost. Tous droits réservés.</p>
+                <div class="legal-links">
+                    <a href="#" id="link-mentions">Mentions légales</a>
+                    <a href="#" id="link-cgu">CGV & CGU</a>
+                    <button class="cookie-settings-btn" id="btn-cookie-trigger">Gestion des cookies</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modale Mentions Légales & CGV (RGPD) -->
+    <div class="modal" id="legal-modal" aria-hidden="true" role="dialog">
+        <div class="modal-dialog">
+            <button class="close-modal" id="btn-close-modal" aria-label="Fermer la fenêtre modale">&times;</button>
+            <div class="modal-content" id="modal-text-content">
+                <!-- Content injected dynamically via JS depending on what links was clicked -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Bannière / Pop-up de limitation des Cookies (RGPD) -->
+    <div class="cookie-banner" id="cookie-popup" aria-hidden="true">
+        <div class="cookie-content">
+            <h3>🍪 Respect de votre vie privée</h3>
+            <p>Locacompost utilise des cookies uniquement pour mémoriser vos préférences et vos articles de blog. Aucun cookie publicitaire tiers n'est déposé.</p>
+            <div class="cookie-actions">
+                <button class="btn btn-secondary btn-sm" id="btn-cookie-deny">Uniquement nécessaires</button>
+                <button class="btn btn-primary btn-sm" id="btn-cookie-accept">Tout accepter</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
